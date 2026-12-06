@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:55:29.239Z",
+  "generatedAt": "2026-12-06T11:54:02.811Z",
   "source": "World Bank Open Data — Indicators API (api.worldbank.org/v2)",
   "note": "Committed snapshot. Refreshed nightly by .github/workflows/refresh-data.yml. The browser reads THIS file, never the live API.",
   "indicators": {
