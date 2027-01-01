@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:50:20.019Z",
+  "generatedAt": "2027-01-01T10:59:15.307Z",
   "source": "IMF World Economic Outlook (DataMapper API, www.imf.org/external/datamapper) — real GDP/capita growth forecast",
   "indicator": "NGDP_RPCH (real GDP growth, %) ÷ LP (population) — real per-capita growth derived per year; WEO's DataMapper has no direct real-per-capita series",
   "note": "Genuine forward-looking forecast (WEO, refreshed each April/October), not an extrapolation of history. Feeds the long-term model's GDP lever default (gdpcapProj) and, per year, Prophet's GDP/capita regressor beyond the last observed year, in build-forecast.py. A country missing here falls back to the trailing World Bank growth-rate extrapolation instead — never a hard failure.",
@@ -7,14 +7,10 @@
     "CAN": {
       "name": "Canada",
       "nextYear": {
-        "year": 2027,
-        "pct": 1.7
+        "year": 2028,
+        "pct": 1.4
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 1.5
-        },
         {
           "year": 2027,
           "pct": 1.7
@@ -40,14 +36,10 @@
     "USA": {
       "name": "United States",
       "nextYear": {
-        "year": 2027,
-        "pct": 2
+        "year": 2028,
+        "pct": 1.8
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 2
-        },
         {
           "year": 2027,
           "pct": 2
@@ -73,14 +65,10 @@
     "GBR": {
       "name": "United Kingdom",
       "nextYear": {
-        "year": 2027,
-        "pct": 0.8
+        "year": 2028,
+        "pct": 1.2
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 0.8
-        },
         {
           "year": 2027,
           "pct": 0.8
@@ -106,14 +94,10 @@
     "NLD": {
       "name": "Netherlands",
       "nextYear": {
-        "year": 2027,
-        "pct": 0.8
+        "year": 2028,
+        "pct": 1
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 1
-        },
         {
           "year": 2027,
           "pct": 0.8
@@ -139,14 +123,10 @@
     "DEU": {
       "name": "Germany",
       "nextYear": {
-        "year": 2027,
+        "year": 2028,
         "pct": 1.3
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 1.6
-        },
         {
           "year": 2027,
           "pct": 1.3
@@ -172,14 +152,10 @@
     "DNK": {
       "name": "Denmark",
       "nextYear": {
-        "year": 2027,
-        "pct": 1.2
+        "year": 2028,
+        "pct": 0.9
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 2.9
-        },
         {
           "year": 2027,
           "pct": 1.2
@@ -205,14 +181,10 @@
     "AUT": {
       "name": "Austria",
       "nextYear": {
-        "year": 2027,
-        "pct": 0.6
+        "year": 2028,
+        "pct": 0.9
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 0.3
-        },
         {
           "year": 2027,
           "pct": 0.6
@@ -238,14 +210,10 @@
     "ITA": {
       "name": "Italy",
       "nextYear": {
-        "year": 2027,
-        "pct": 0.7
+        "year": 2028,
+        "pct": 0.9
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 0.9
-        },
         {
           "year": 2027,
           "pct": 0.7
@@ -271,14 +239,10 @@
     "POL": {
       "name": "Poland",
       "nextYear": {
-        "year": 2027,
+        "year": 2028,
         "pct": 2.7
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 3.9
-        },
         {
           "year": 2027,
           "pct": 2.7
@@ -304,14 +268,10 @@
     "BEL": {
       "name": "Belgium",
       "nextYear": {
-        "year": 2027,
-        "pct": 0.8
+        "year": 2028,
+        "pct": 0.9
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 0.3
-        },
         {
           "year": 2027,
           "pct": 0.8
@@ -337,14 +297,10 @@
     "BGR": {
       "name": "Bulgaria",
       "nextYear": {
-        "year": 2027,
-        "pct": 3.6
+        "year": 2028,
+        "pct": 3.5
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 3.5
-        },
         {
           "year": 2027,
           "pct": 3.6
@@ -370,14 +326,10 @@
     "CZE": {
       "name": "Czechia",
       "nextYear": {
-        "year": 2027,
-        "pct": 2.1
+        "year": 2028,
+        "pct": 2.4
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 1.7
-        },
         {
           "year": 2027,
           "pct": 2.1
@@ -403,14 +355,10 @@
     "EST": {
       "name": "Estonia",
       "nextYear": {
-        "year": 2027,
-        "pct": 2.5
+        "year": 2028,
+        "pct": 2.2
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 1.9
-        },
         {
           "year": 2027,
           "pct": 2.5
@@ -436,14 +384,10 @@
     "IRL": {
       "name": "Ireland",
       "nextYear": {
-        "year": 2027,
-        "pct": 2.8
+        "year": 2028,
+        "pct": 2
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": -2
-        },
         {
           "year": 2027,
           "pct": 2.8
@@ -469,14 +413,10 @@
     "GRC": {
       "name": "Greece",
       "nextYear": {
-        "year": 2027,
-        "pct": 2
+        "year": 2028,
+        "pct": 1.8
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 1.9
-        },
         {
           "year": 2027,
           "pct": 2
@@ -502,14 +442,10 @@
     "ESP": {
       "name": "Spain",
       "nextYear": {
-        "year": 2027,
-        "pct": 0.8
+        "year": 2028,
+        "pct": 0.9
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 1.5
-        },
         {
           "year": 2027,
           "pct": 0.8
@@ -535,14 +471,10 @@
     "FRA": {
       "name": "France",
       "nextYear": {
-        "year": 2027,
-        "pct": 0.4
+        "year": 2028,
+        "pct": 1
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 0.1
-        },
         {
           "year": 2027,
           "pct": 0.4
@@ -568,14 +500,10 @@
     "CHE": {
       "name": "Switzerland",
       "nextYear": {
-        "year": 2027,
-        "pct": 0.5
+        "year": 2028,
+        "pct": 1.2
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 1.1
-        },
         {
           "year": 2027,
           "pct": 0.5
@@ -601,14 +529,10 @@
     "HRV": {
       "name": "Croatia",
       "nextYear": {
-        "year": 2027,
-        "pct": 2.1
+        "year": 2028,
+        "pct": 2.2
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 2
-        },
         {
           "year": 2027,
           "pct": 2.1
@@ -634,14 +558,10 @@
     "CYP": {
       "name": "Cyprus",
       "nextYear": {
-        "year": 2027,
-        "pct": 2.3
+        "year": 2028,
+        "pct": 1.9
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 1.6
-        },
         {
           "year": 2027,
           "pct": 2.3
@@ -667,14 +587,10 @@
     "LVA": {
       "name": "Latvia",
       "nextYear": {
-        "year": 2027,
-        "pct": 2
+        "year": 2028,
+        "pct": 2.3
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 2.5
-        },
         {
           "year": 2027,
           "pct": 2
@@ -700,14 +616,10 @@
     "LTU": {
       "name": "Lithuania",
       "nextYear": {
-        "year": 2027,
-        "pct": 2
+        "year": 2028,
+        "pct": 2.7
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 2.5
-        },
         {
           "year": 2027,
           "pct": 2
@@ -733,14 +645,10 @@
     "LUX": {
       "name": "Luxembourg",
       "nextYear": {
-        "year": 2027,
-        "pct": -0.4
+        "year": 2028,
+        "pct": 0.1
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": -0.9
-        },
         {
           "year": 2027,
           "pct": -0.4
@@ -766,14 +674,10 @@
     "HUN": {
       "name": "Hungary",
       "nextYear": {
-        "year": 2027,
-        "pct": 2.3
+        "year": 2028,
+        "pct": 2.6
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 2.2
-        },
         {
           "year": 2027,
           "pct": 2.3
@@ -799,14 +703,10 @@
     "MLT": {
       "name": "Malta",
       "nextYear": {
-        "year": 2027,
+        "year": 2028,
         "pct": 2.3
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 2.2
-        },
         {
           "year": 2027,
           "pct": 2.3
@@ -832,14 +732,10 @@
     "PRT": {
       "name": "Portugal",
       "nextYear": {
-        "year": 2027,
-        "pct": 2.2
+        "year": 2028,
+        "pct": 2.1
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 2.4
-        },
         {
           "year": 2027,
           "pct": 2.2
@@ -865,14 +761,10 @@
     "ROU": {
       "name": "Romania",
       "nextYear": {
-        "year": 2027,
-        "pct": 2.5
+        "year": 2028,
+        "pct": 2.9
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": -0.3
-        },
         {
           "year": 2027,
           "pct": 2.5
@@ -898,14 +790,10 @@
     "SVN": {
       "name": "Slovenia",
       "nextYear": {
-        "year": 2027,
-        "pct": 2.1
+        "year": 2028,
+        "pct": 2
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 3
-        },
         {
           "year": 2027,
           "pct": 2.1
@@ -931,14 +819,10 @@
     "SVK": {
       "name": "Slovakia",
       "nextYear": {
-        "year": 2027,
-        "pct": 1.9
+        "year": 2028,
+        "pct": 2.9
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 1
-        },
         {
           "year": 2027,
           "pct": 1.9
@@ -964,14 +848,10 @@
     "FIN": {
       "name": "Finland",
       "nextYear": {
-        "year": 2027,
-        "pct": 1.1
+        "year": 2028,
+        "pct": 1
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 1.3
-        },
         {
           "year": 2027,
           "pct": 1.1
@@ -997,14 +877,10 @@
     "SWE": {
       "name": "Sweden",
       "nextYear": {
-        "year": 2027,
-        "pct": 1.5
+        "year": 2028,
+        "pct": 1.4
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 1.7
-        },
         {
           "year": 2027,
           "pct": 1.5
@@ -1030,14 +906,10 @@
     "ISL": {
       "name": "Iceland",
       "nextYear": {
-        "year": 2027,
-        "pct": -0.2
+        "year": 2028,
+        "pct": -0.1
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": -0.9
-        },
         {
           "year": 2027,
           "pct": -0.2
@@ -1063,14 +935,10 @@
     "NOR": {
       "name": "Norway",
       "nextYear": {
-        "year": 2027,
-        "pct": 0.6
+        "year": 2028,
+        "pct": 0.4
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 0.8
-        },
         {
           "year": 2027,
           "pct": 0.6
@@ -1096,14 +964,10 @@
     "MNE": {
       "name": "Montenegro",
       "nextYear": {
-        "year": 2027,
-        "pct": 2.6
+        "year": 2028,
+        "pct": 3
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 3
-        },
         {
           "year": 2027,
           "pct": 2.6
@@ -1129,14 +993,10 @@
     "MKD": {
       "name": "North Macedonia",
       "nextYear": {
-        "year": 2027,
-        "pct": 3.7
+        "year": 2028,
+        "pct": 3.6
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 4.1
-        },
         {
           "year": 2027,
           "pct": 3.7
@@ -1162,14 +1022,10 @@
     "SRB": {
       "name": "Serbia",
       "nextYear": {
-        "year": 2027,
-        "pct": 4.9
+        "year": 2028,
+        "pct": 4.3
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 4
-        },
         {
           "year": 2027,
           "pct": 4.9
@@ -1195,14 +1051,10 @@
     "TUR": {
       "name": "Türkiye",
       "nextYear": {
-        "year": 2027,
-        "pct": 3.1
+        "year": 2028,
+        "pct": 3.5
       },
       "years": [
-        {
-          "year": 2026,
-          "pct": 2.2
-        },
         {
           "year": 2027,
           "pct": 3.1
