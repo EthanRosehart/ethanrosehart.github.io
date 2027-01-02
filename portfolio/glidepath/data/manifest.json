@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:38:08.781Z",
+  "generatedAt": "2027-01-02T10:50:50.331Z",
   "note": "Provenance manifest for every snapshot under data/. Rebuilt at the end of each nightly refresh (scripts/build-manifest.mjs).",
   "upstreams": {
     "openflights": {
@@ -35,7 +35,7 @@
   },
   "snapshots": {
     "activity-index.json": {
-      "generatedAt": "2027-01-01T10:59:13.827Z",
+      "generatedAt": "2027-01-02T10:16:51.292Z",
       "airports": 448,
       "airportsBySource": {
         "bts": 35,
@@ -47,22 +47,22 @@
       "files": 448
     },
     "airports.json": {
-      "generatedAt": "2027-01-01T10:58:19.609Z",
+      "generatedAt": "2027-01-02T10:15:59.118Z",
       "airports": 448,
       "upstream": "openflights"
     },
     "macro.json": {
-      "generatedAt": "2027-01-01T10:59:14.542Z",
+      "generatedAt": "2027-01-02T10:17:00.019Z",
       "countries": 37,
       "upstream": "worldbank"
     },
     "imf-weo.json": {
-      "generatedAt": "2027-01-01T10:59:15.307Z",
+      "generatedAt": "2027-01-02T10:17:01.201Z",
       "countries": 37,
       "upstream": "imf"
     },
     "forecast-meta.json": {
-      "generatedAt": "2027-01-01T11:38:05.088254+00:00",
+      "generatedAt": "2027-01-02T10:50:44.757658+00:00",
       "model": "auto-selected per series by backtest MASE"
     },
     "forecasts/": {
